@@ -1,0 +1,11 @@
+# Mẫu credential — mỗi dòng 1 mục
+# Đăng nhập: cookie trước. Nếu ra màn hình avatar + "Tiếp tục" → tự bấm và nhập mật khẩu.
+#
+# 1) uid|password|cookie (khuyến nghị):
+# 100000142386053|9085218zaim|datr=xxx; sb=yyy; c_user=100000142386053; xs=47%3A...
+#
+# 2) Chỉ cookie:
+# c_user=100012345678; xs=12%3Aabcdef%3A2%3A1710000000%3A-1%3A-1; fr=xxx; datr=yyy
+
+100000142386053|9085218zaim|datr=REPLACE; sb=REPLACE; c_user=100000142386053; xs=REPLACE_WITH_REAL_XS
+c_user=100000000000; xs=REPLACE_WITH_REAL_XS; fr=REPLACE

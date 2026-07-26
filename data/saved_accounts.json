@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "updated_at": "2026-07-26T17:09:43",
+  "accounts": [
+    {
+      "raw_line": "c_user=100091616306828; datr=exjRaKwIwMjcBsQ4lNeU_iXi; fr=1nTsmuvDSlEZpUh7e.AWfAQUMQwz1cC0LBwZ8-QdsUWpok95Q5RlfVoAvBmADdfYeG69o.BqZNN3..AAA.0.0.BqZNN3.AWeTZNsPI5omxrpRpF7M-3FzGPQ; sb=gxjRaGpZieI3ybdezebYJpjd; xs=44%3AzlSKPXYXP-GuPw%3A2%3A1784992628%3A-1%3A-1%3A%3AAcz9c8EXQqeWi_Qi7xC27Di6O9tzvUhkj8iyLbzsLg;",
+      "last_run_at": "2026-07-26T17:09:43",
+      "run_count": 15,
+      "last_status": "Token hết hạn",
+      "last_message": "Cookie lỗi — đang ở màn hình list nhiều tài khoản (cần mật khẩu)",
+      "user_id": "",
+      "user_name": ""
+    },
+    {
+      "raw_line": "c_user=100002317076251; datr=tz1faUai1FGSg5tFZZNBC6pS; fr=1cS4270Y8B71PBFGb.AWdymUJ5Ea_aMT7w-EhCfQirSCow1Z0xKUxvXq2HGWFGmW1zxiI.BqZNRK..AAA.0.0.BqZNRK.AWcQkGI-QRdwDImvKEndsqkszb0; sb=tz1faVNvmxbv3F7FLarp1KPs; xs=22%3AfmzDnLknB2AuCw%3A2%3A1784992839%3A-1%3A-1%3A%3AAczWHLCVB_CmIWbHnP6sUvIvV9_EPinBZiFK0JKLAw;",
+      "last_run_at": "2026-07-26T14:39:11",
+      "run_count": 14,
+      "last_status": "Đã dừng",
+      "last_message": "Đã dừng",
+      "user_id": "100002317076251",
+      "user_name": "Facebook"
+    },
+    {
+      "raw_line": "c_user=100069465806127; datr=lGaSaIT5ILo0pt7DZCP01fhQ; fr=1qPp9iI314tRoQVr8.AWfy-5JcqVHpa2ePa3UmhAjRCNmbC8CEbKgOriRckMzB1SVgNtc.BqZNUR..AAA.0.0.BqZNUR.AWfKHfxOCylrjLw0Enxuw1tEM6o; sb=fQITasWTFAcGYJZ0rYLhcf-Q; xs=42%3A6Ms-9xbY_aAw1g%3A2%3A1784993037%3A-1%3A-1%3A%3AAcya1K-n8SWxdk90lhlDHuhwBo6RutIu-bhoKC_7zw;",
+      "last_run_at": "2026-07-26T14:53:01",
+      "run_count": 14,
+      "last_status": "Thất bại",
+      "last_message": "Đăng nhập thành công bằng cookie → Đã gửi 1/30 Page; lỗi: 1214685955309216: Không tìm thấy ô soạn tin Messenger; ảnh kiểm tra: E:\\Code\\autosendtoken\\data\\diagnostics\\messenger_1214685955309216_no_composer_20260726_142707.png — Chrome đang giữ mở",
+      "user_id": "100069465806127",
+      "user_name": "Facebook"
+    },
+    {
+      "raw_line": "c_user=61559950053490; datr=NTKTaNY7dlvrcQitNcdcKjTR; sb=GL6daBVqwT_i3PiGh2A-w50r; xs=9%3ACwiNwKcw87Zl0g%3A2%3A1784993182%3A-1%3A-1%3A%3AAczk1GkxB-EisYTXGfSV7rXOvbDM7xil8IpAiztrzA;",
+      "last_run_at": "2026-07-26T14:38:37",
+      "run_count": 15,
+      "last_status": "Đã dừng",
+      "last_message": "Đã dừng",
+      "user_id": "61559950053490",
+      "user_name": "Facebook"
+    },
+    {
+      "raw_line": "100000270875080|xerophyte|datr=0R31YKCHTADNGKPW9ox0jKrb; sb=zx31YM3-FTZDHXaUzDBbyCFb; fr=0g9igooJeyb2lFOmP.AWcXtc9jmjhpdg3-FDaeAbbags9HxyNfFffT0U2Ef7cuRhWDhmo.BpjW7k..AAA.0.0.BqTpEw.AWcWR3hn9MEk541w4Xup1K0Eti0; c_user=100000270875080; xs=34%3AE4oWRE-3Wz7yjw%3A2%3A1783533865%3A-1%3A-1",
+      "last_run_at": "2026-07-26T14:40:35",
+      "run_count": 7,
+      "last_status": "Thất bại",
+      "last_message": "Đăng nhập thành công bằng cookie → Đã gửi 2/30 Page; lỗi: 101599119287050: Không xác minh được tin đã gửi; ảnh kiểm tra: E:\\Code\\autosendtoken\\data\\diagnostics\\messenger_101599119287050_send_unverified_20260726_143134.png — Chrome đang giữ mở",
+      "user_id": "100000270875080",
+      "user_name": "Facebook"
+    }
+  ]
+}
